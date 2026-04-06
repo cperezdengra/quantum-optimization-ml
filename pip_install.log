@@ -1,0 +1,21 @@
+Collecting qiskit-algorithms==0.4.0
+  Using cached qiskit_algorithms-0.4.0-py3-none-any.whl.metadata (4.7 kB)
+Requirement already satisfied: qiskit>=1.0 in ./venv/lib/python3.13/site-packages (from qiskit-algorithms==0.4.0) (2.1.1)
+Requirement already satisfied: scipy>=1.4 in ./venv/lib/python3.13/site-packages (from qiskit-algorithms==0.4.0) (1.16.0)
+Requirement already satisfied: numpy>=1.17 in ./venv/lib/python3.13/site-packages (from qiskit-algorithms==0.4.0) (1.26.4)
+Requirement already satisfied: rustworkx>=0.15.0 in ./venv/lib/python3.13/site-packages (from qiskit>=1.0->qiskit-algorithms==0.4.0) (0.16.0)
+Requirement already satisfied: dill>=0.3 in ./venv/lib/python3.13/site-packages (from qiskit>=1.0->qiskit-algorithms==0.4.0) (0.4.0)
+Requirement already satisfied: stevedore>=3.0.0 in ./venv/lib/python3.13/site-packages (from qiskit>=1.0->qiskit-algorithms==0.4.0) (5.4.1)
+Requirement already satisfied: typing-extensions in ./venv/lib/python3.13/site-packages (from qiskit>=1.0->qiskit-algorithms==0.4.0) (4.14.1)
+Requirement already satisfied: pbr>=2.0.0 in ./venv/lib/python3.13/site-packages (from stevedore>=3.0.0->qiskit>=1.0->qiskit-algorithms==0.4.0) (6.1.1)
+Requirement already satisfied: setuptools in ./venv/lib/python3.13/site-packages (from pbr>=2.0.0->stevedore>=3.0.0->qiskit>=1.0->qiskit-algorithms==0.4.0) (80.9.0)
+Using cached qiskit_algorithms-0.4.0-py3-none-any.whl (327 kB)
+Installing collected packages: qiskit-algorithms
+  Attempting uninstall: qiskit-algorithms
+    Found existing installation: qiskit-algorithms 0.3.1
+    Uninstalling qiskit-algorithms-0.3.1:
+      Successfully uninstalled qiskit-algorithms-0.3.1
+Successfully installed qiskit-algorithms-0.4.0
+
+[notice] A new release of pip is available: 25.1.1 -> 26.0.1
+[notice] To update, run: pip install --upgrade pip

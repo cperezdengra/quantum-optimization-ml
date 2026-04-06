@@ -1,0 +1,14 @@
+Grafo generado con 6 nodos y 10 aristas.
+Traceback (most recent call last):
+  File "/Users/carlosperezdengra/Desktop/quantum-optimization-ml/main.py", line 30, in <module>
+    main()
+    ~~~~^^
+  File "/Users/carlosperezdengra/Desktop/quantum-optimization-ml/main.py", line 17, in main
+    gamma, beta = ml_model.predict_params(G)
+                  ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/carlosperezdengra/Desktop/quantum-optimization-ml/ml_model.py", line 17, in predict_params
+    features = self._extract_features(graph)
+  File "/Users/carlosperezdengra/Desktop/quantum-optimization-ml/ml_model.py", line 27, in _extract_features
+    nx.algorithms.approximation.average_node_connectivity(graph)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'networkx.algorithms.approximation' has no attribute 'average_node_connectivity'. Did you mean: 'local_node_connectivity'?
